@@ -7,7 +7,7 @@ class HCSR04 {
         float calculateDistanceInMetres(long echoTime);
 
     private:
-    // HC-SR04 pins
+        // HC-SR04 pins
         const int TRIG_PIN = 5;
         const int ECHO_PIN = 18;
 
