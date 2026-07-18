@@ -20,5 +20,5 @@ long HCSR04::captureEchoTime() {
 
 };
 float HCSR04::calculateDistanceInMetres(long echoTime) {
-    (echoTime * 0.000343) / 2.0;
+    return (echoTime * 0.000343) / 2.0;
 };

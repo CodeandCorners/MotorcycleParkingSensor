@@ -32,8 +32,8 @@ Threshold DistanceAlertOrchestrator::thresholdCalculator(float currentDistance){
     }
  }
 
-
 void DistanceAlertOrchestrator::runCalculatePrintlnAlert() {
+    Serial.println("run?");
    long durationOfEcho = hcsr04.captureEchoTime();
    float distance = hcsr04.calculateDistanceInMetres(durationOfEcho);
    Threshold calculatedThreshold = thresholdCalculator(distance);
@@ -42,3 +42,4 @@ void DistanceAlertOrchestrator::runCalculatePrintlnAlert() {
    delay(200);
 
 }
+
