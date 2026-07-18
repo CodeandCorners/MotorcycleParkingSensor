@@ -1,10 +1,10 @@
 #include "HCSR04.h"
 #include <Arduino.h>
 
-
 void HCSR04::connect() {
   pinMode(TRIG_PIN, OUTPUT);
   pinMode(ECHO_PIN, INPUT);
+  Serial.println("HCSR04 CONNECTED");
 };
 
 long HCSR04::captureEchoTime() {
